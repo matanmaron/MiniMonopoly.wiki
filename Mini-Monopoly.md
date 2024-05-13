@@ -1,7 +1,7 @@
 # **Play Now**
 https://matanmaron.itch.io/mini-monopoly
 
-# **Gameplay**
+# **Mini Monopoly**
 ![image](https://github.com/matanmaron/MiniMonopoly/blob/main/Assets/minimonopoly.png)
 
 Mini-Monopoly is a compact version of the classic board game designed specifically for a job application. It features simplified gameplay with rolling dice, single version properties, and accommodates two players.
